@@ -73,3 +73,7 @@ To reproduce the browser acceptance check with fictional data:
 ## Privacy and publication
 
 The repository includes source, documentation, tests, and fictional fixtures only. Credentials and browser expense data do not belong in Git. `.gitignore` excludes environment files, local state, and logs. Commit metadata uses a project pseudonym and a GitHub no-reply address.
+
+## License
+
+SplitTrail is available under the [MIT License](LICENSE).
