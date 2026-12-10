@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174a3b">
+  <meta name="description" content="Split group expenses, keep a clear trail, and save everything on your device.">
+  <title>SplitTrail · A fair share of every adventure</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="SplitTrail home"><img src="/icon.svg" width="40" height="40" alt=""><span>SplitTrail</span></a>
+      <p class="tagline">Good trips. Clear tabs.</p>
+      <div class="sidebar-heading">YOUR TRIPS</div>
+      <nav id="trip-list" aria-label="Your trips"></nav>
+      <button id="new-trip" class="button secondary full">+ New trip</button>
+      <div class="local-note"><span class="local-symbol" aria-hidden="true">◇</span><strong>Yours to keep</strong><p>Saved in this browser.<br>No accounts. No cloud.</p><span id="offline-status">Preparing offline access…</span></div>
+    </aside>
+    <main id="main">
+      <div id="notice" role="status" aria-live="polite" tabindex="-1" hidden></div>
+      <section id="welcome" class="welcome">
+        <div class="eyebrow">LESS MATH, MORE MEMORIES</div>
+        <h1>A fair share of<br>every adventure.</h1>
+        <p>One place for the people, the expenses, and the little details that keep a trip fair.</p>
+        <div class="welcome-art" aria-hidden="true"><div class="sun"></div><div class="mountain back"></div><div class="mountain front"></div><div class="trail"></div><span class="art-label">TAKE THE SCENIC ROUTE</span></div>
+        <div class="start-grid">
+          <section class="panel"><div class="eyebrow">START SOMETHING GOOD</div><h2>Create a trip</h2><form id="create-trip-form"><label for="trip-name">Trip name</label><input id="trip-name" name="name" placeholder="e.g. Pine Valley weekend" maxlength="80" required><label for="trip-currency">Currency</label><select id="trip-currency" name="currency"><option value="EUR">EUR · Euro</option><option value="USD">USD · US dollar</option><option value="GBP">GBP · British pound</option></select><button class="button primary" type="submit">Create trip</button></form></section>
+          <div class="intro"><span class="intro-icon" aria-hidden="true">✳</span><h2>Every cent has a trail.</h2><p>Add your people, record an expense, and choose who shares it. We’ll show exactly how each balance adds up.</p><button id="load-demo" class="text-button">Explore a fictional sample</button></div>
+        </div>
+      </section>
+      <section id="trip-view" hidden></section>
+    </main>
+  </div>
+  <noscript>SplitTrail needs JavaScript enabled to calculate and save expenses.</noscript>
+</body>
+</html>
